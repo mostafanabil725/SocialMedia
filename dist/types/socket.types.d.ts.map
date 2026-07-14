@@ -1,0 +1,1 @@
+{"version":3,"file":"socket.types.d.ts","sourceRoot":"","sources":["../../src/types/socket.types.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,YAAY,EAAE,MAAM,yBAAyB,CAAC;AAIvD,OAAO,QAAQ,WAAW,CAAC;IACzB,UAAU,UAAU;QAClB,IAAI,EAAE,YAAY,CAAC;KACpB;CACF"}

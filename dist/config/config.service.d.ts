@@ -1,0 +1,24 @@
+export declare const PORT: string;
+export declare const DB_URI: string;
+export declare const SALT: number;
+export declare const ENCRYPTION_SECRET_KEY: string;
+export declare const REDIS_URI: string;
+export declare const USER_ACCESS_SECRET_KEY: string;
+export declare const USER_REFRESH_SECRET_KEY: string;
+export declare const ADMIN_ACCESS_SECRET_KEY: string;
+export declare const ADMIN_REFRESH_SECRET_KEY: string;
+export declare const ACCESS_TOKEN_EXPIRES: number;
+export declare const REFRESH_TOKEN_EXPIRES: number;
+export declare const OTP_EXPIRES: number;
+export declare const OTP_RESEND_MAX: number;
+export declare const GOOGLE_CLIENT_ID: string;
+export declare const USER_EMAIL: string;
+export declare const USER_PASSWORD: string;
+export declare const EMAIL_SERVICE: string | undefined;
+export declare const EMAIL_HOST: string | undefined;
+export declare const EMAIL_PORT: number;
+export declare const EMAIL_SECURE: boolean;
+export declare const EMAIL_FROM_NAME: string;
+export declare const EMAIL_FROM_ADDRESS: string;
+export declare const WHITE_LIST: string[];
+//# sourceMappingURL=config.service.d.ts.map

@@ -1,0 +1,1 @@
+{"version":3,"file":"express.types.d.ts","sourceRoot":"","sources":["../../src/types/express.types.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,YAAY,EAAE,MAAM,yBAAyB,CAAC;AACvD,OAAO,EAAE,gBAAgB,EAAE,MAAM,yBAAyB,CAAC;AAG3D,OAAO,QAAQ,2BAA2B,CAAC;IACvC,UAAU,OAAO;QACb,IAAI,CAAC,EAAE,YAAY,CAAC;QACpB,OAAO,CAAC,EAAE,gBAAgB,CAAA;KAC7B;CACJ"}
